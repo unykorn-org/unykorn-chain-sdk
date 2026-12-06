@@ -1,0 +1,12 @@
+{
+  "name": "unykorn-chain-sdk",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "node --test && node bin/cli.mjs chains",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}

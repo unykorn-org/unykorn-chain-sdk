@@ -1,0 +1,35 @@
+{
+  "name": "unykorn-chain-sdk",
+  "version": "1.0.0",
+  "description": "Zero-dependency non-custodial Node.js 22 ESM SDK and CLI for UnyKorn Record Chain (eip155:37332) and Base (eip155:8453)",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "unykorn-chain-sdk": "bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unykorn-org/unykorn-chain-sdk.git"
+  },
+  "homepage": "https://unykorn.org",
+  "license": "MIT",
+  "keywords": [
+    "unykorn",
+    "eip155:37332",
+    "eip155:8453",
+    "base",
+    "x402",
+    "l402",
+    "non-custodial",
+    "bigint"
+  ]
+}
