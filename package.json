@@ -21,7 +21,7 @@
     "url": "git+https://github.com/unykorn-org/unykorn-chain-sdk.git"
   },
   "homepage": "https://unykorn.org",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "unykorn",
     "eip155:37332",
