@@ -4,7 +4,7 @@ export const UNYKORN_RECORD_CHAIN = Object.freeze({
   chainId: 37332,
   chainIdBigInt: 37332n,
   name: "UnyKorn Record Chain",
-  rpcUrl: "https://chain.unykorn.ai/gate/",
+  rpcUrl: "https://proof.unykorn.org/api/evm",
   explorerUrl: "https://chain.unykorn.ai/explorer",
   nativeCurrency: Object.freeze({
     name: "UnyKorn",
