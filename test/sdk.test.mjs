@@ -30,7 +30,7 @@ function createIoBuffer() {
 test("canonical chains expose UnyKorn Record Chain (37332) and Base (8453)", () => {
   assert.equal(CANONICAL_CHAINS.length, 2);
   assert.equal(UNYKORN_RECORD_CHAIN.caip2, "eip155:37332");
-  assert.equal(UNYKORN_RECORD_CHAIN.rpcUrl, "https://chain.unykorn.ai/gate/");
+  assert.equal(UNYKORN_RECORD_CHAIN.rpcUrl, "https://proof.unykorn.org/api/evm");
   assert.equal(UNYKORN_RECORD_CHAIN.explorerUrl, "https://chain.unykorn.ai/explorer");
   assert.equal(UNYKORN_RECORD_CHAIN.custodyModel, "non-custodial");
 

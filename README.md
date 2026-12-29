@@ -13,7 +13,7 @@ Zero-dependency non-custodial Node.js 22 ESM SDK and CLI for **UnyKorn Record Ch
 
 | Chain | CAIP-2 | RPC Gate | Explorer |
 |---|---|---|---|
-| **UnyKorn Record Chain** | `eip155:37332` | `https://chain.unykorn.ai/gate/` | `https://chain.unykorn.ai/explorer` |
+| **UnyKorn Record Chain** | `eip155:37332` | `https://proof.unykorn.org/api/evm` | `https://chain.unykorn.ai/explorer` |
 | **Base** | `eip155:8453` | `https://mainnet.base.org` | `https://basescan.org` |
 
 ## 1-Click CLI Quickstart
